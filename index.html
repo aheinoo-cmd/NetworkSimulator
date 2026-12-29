@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071327">
+  <title>NIA Hotel Design | Hotel Network Operations Center</title>
+  <link rel="icon" href="logo.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-active">
+  <div class="app-shell" inert>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <span class="brand-mark"><img src="logo.jpeg" alt=""></span>
+        <span class="brand-name">NIA<span>Hotel Design</span></span>
+      </div>
+      <div class="workspace-label"><span class="workspace-dot"></span> Network workspace</div>
+      <nav id="nav" aria-label="Workspace navigation"></nav>
+      <div class="sidebar-footer">
+        <div class="footer-mark"><img src="logo.jpeg" alt=""></div>
+        <div><strong>NIA Hotel Design</strong><span>Network simulation</span></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button class="menu-toggle" data-a="menu" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+        <div class="breadcrumbs"><span class="mobile-brand"><img src="logo.jpeg" alt=""> NIA</span><span class="desktop-crumb">Workspace</span><span class="crumb-divider">/</span><strong id="crumb">Overview</strong></div>
+        <div class="top-actions"><span id="chip" class="status-chip"></span><button class="help-button" data-a="intro" aria-label="Replay welcome experience" title="Replay welcome experience">?</button></div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <section id="intro" role="dialog" aria-modal="true" aria-labelledby="intro-title" data-phase="welcome" tabindex="-1">
+    <div class="intro-grid" aria-hidden="true"></div>
+    <header class="intro-header">
+      <div class="intro-brand"><span class="brand-mark"><img src="logo.jpeg" alt=""></span><span><strong>NIA</strong><small>Hotel Design</small></span></div>
+      <button class="skip-intro" data-a="skip">Skip intro <span aria-hidden="true">→</span></button>
+    </header>
+    <div class="intro-stage">
+      <div class="intro-copy" id="slide-copy">
+        <div class="intro-kicker"><span></span> Hotel Network Operations Center</div>
+        <h1 id="intro-title">WELCOME TO NIA<br><em>HOTEL DESIGN</em></h1>
+        <p id="intro-description">Intelligent connectivity. Seamless hospitality. One unified network.</p>
+        <div class="intro-actions">
+          <button class="explore-button" data-a="boot"><span class="play-icon" aria-hidden="true">▶</span> CLICK TO EXPLORE THE MIRACLE</button>
+          <div id="intro-loading" hidden>
+            <div id="load" role="status" aria-live="polite"></div>
+            <div class="load-track"><span id="load-bar"></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="intro-visual" aria-hidden="true">
+        <svg class="network-art" viewBox="0 0 560 500" fill="none">
+          <defs>
+            <radialGradient id="artGlow"><stop stop-color="#147cff" stop-opacity=".36"/><stop offset="1" stop-color="#147cff" stop-opacity="0"/></radialGradient>
+            <linearGradient id="artLine" x1="45" y1="100" x2="510" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#2379ff"/><stop offset=".5" stop-color="#55e3ff"/><stop offset="1" stop-color="#2364e8"/></linearGradient>
+            <pattern id="artDots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4fa4ff" opacity=".28"/></pattern>
+            <filter id="nodeGlow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <circle cx="280" cy="245" r="245" fill="url(#artGlow)"/>
+          <circle cx="280" cy="245" r="210" fill="url(#artDots)" opacity=".55"/>
+          <g class="orbit-lines" stroke="#387ddc" stroke-width="1">
+            <circle cx="280" cy="245" r="205" stroke-dasharray="3 8"/>
+            <circle cx="280" cy="245" r="171" opacity=".6"/>
+            <ellipse cx="280" cy="245" rx="239" ry="98" transform="rotate(-27 280 245)" opacity=".65"/>
+            <ellipse cx="280" cy="245" rx="239" ry="98" transform="rotate(27 280 245)" opacity=".4"/>
+          </g>
+          <g class="art-links" stroke="url(#artLine)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path pathLength="1" d="M280 245 145 165 95 235 145 330 280 245 415 330 465 235 415 165 280 245"/>
+            <path pathLength="1" d="M145 165 220 82 340 82 415 165 M145 330 220 408 340 408 415 330"/>
+            <path pathLength="1" d="M280 245 220 82 M280 245 340 82 M280 245 220 408 M280 245 340 408"/>
+            <path pathLength="1" d="M95 235 65 145 145 165 M95 235 65 340 145 330 M465 235 495 145 415 165 M465 235 495 340 415 330"/>
+          </g>
+          <g class="art-nodes" fill="#72e9ff" stroke="#2387ff" stroke-width="2" filter="url(#nodeGlow)">
+            <circle cx="145" cy="165" r="5"/><circle cx="95" cy="235" r="5"/><circle cx="145" cy="330" r="5"/>
+            <circle cx="220" cy="82" r="5"/><circle cx="340" cy="82" r="5"/><circle cx="415" cy="165" r="5"/>
+            <circle cx="465" cy="235" r="5"/><circle cx="415" cy="330" r="5"/><circle cx="220" cy="408" r="5"/><circle cx="340" cy="408" r="5"/>
+            <circle cx="65" cy="145" r="3"/><circle cx="65" cy="340" r="3"/><circle cx="495" cy="145" r="3"/><circle cx="495" cy="340" r="3"/>
+          </g>
+          <g class="art-packets" fill="#b4f7ff">
+            <circle r="3"><animateMotion dur="3s" repeatCount="indefinite" path="M95 235 145 165 280 245 415 330 465 235"/></circle>
+            <circle r="3"><animateMotion dur="3.6s" repeatCount="indefinite" path="M340 82 280 245 220 408"/></circle>
+          </g>
+          <g class="hub-rings" stroke="#37baff">
+            <circle cx="280" cy="245" r="83" stroke-width="1.5" stroke-dasharray="4 6"/>
+            <circle cx="280" cy="245" r="73" stroke-width="2"/>
+          </g>
+        </svg>
+        <svg class="layer-art" viewBox="0 0 560 500" fill="none">
+          <defs>
+            <linearGradient id="layerFill" x1="0" y1="0" x2="1" y2="1">
+              <stop stop-color="#2355a0"/><stop offset="1" stop-color="#103055"/>
+            </linearGradient>
+            <filter id="layerGlow" x="-80%" y="-80%" width="260%" height="260%">
+              <feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <g stroke="#4dbdff" stroke-dasharray="3 7" opacity=".55">
+            <path d="M90 160v190M250 105v190M468 155v190M305 214v190"/>
+          </g>
+          <g class="layer-plane layer-bottom">
+            <path d="M90 350 250 295 468 345 305 404Z" fill="url(#layerFill)" stroke="#398cff" stroke-width="1.5"/>
+            <path d="m130 337 215 53m-175-67 215 53m-175-67 215 53m-294 1 160-55m-116 65 160-55m-115 65 160-55" stroke="#438ecf" opacity=".55"/>
+            <g fill="#60dbff" filter="url(#layerGlow)"><circle cx="130" cy="346" r="4"/><circle cx="220" cy="367" r="4"/><circle cx="345" cy="383" r="4"/><circle cx="416" cy="355" r="4"/></g>
+          </g>
+          <g class="layer-plane layer-middle">
+            <path d="M90 255 250 200 468 250 305 309Z" fill="url(#layerFill)" stroke="#46aaff" stroke-width="1.5"/>
+            <path d="m130 242 215 53m-175-67 215 53m-175-67 215 53m-294 1 160-55m-116 65 160-55m-115 65 160-55" stroke="#438ecf" opacity=".55"/>
+            <g fill="#60dbff" filter="url(#layerGlow)"><circle cx="165" cy="249" r="5"/><circle cx="305" cy="278" r="5"/><circle cx="386" cy="249" r="5"/></g>
+          </g>
+          <g class="layer-plane layer-top">
+            <path d="M90 160 250 105 468 155 305 214Z" fill="url(#layerFill)" stroke="#55dbff" stroke-width="1.5"/>
+            <path d="m130 147 215 53m-175-67 215 53m-175-67 215 53m-294 1 160-55m-116 65 160-55m-115 65 160-55" stroke="#55dbff" opacity=".45"/>
+            <g fill="#a3efff" filter="url(#layerGlow)"><circle cx="250" cy="105" r="5"/><circle cx="90" cy="160" r="4"/><circle cx="305" cy="214" r="4"/><circle cx="468" cy="155" r="4"/></g>
+          </g>
+        </svg>
+        <div class="art-logo"><img src="logo.jpeg" alt=""></div>
+        <div class="art-label"><span></span> <b id="art-caption">NETWORK VISUALIZATION</b></div>
+      </div>
+    </div>
+    <footer class="intro-footer">
+      <div class="slide-progress" aria-label="Welcome sequence progress">
+        <span class="slide-segment current"></span><span class="slide-segment"></span><span class="slide-segment"></span>
+        <span id="slide-count">01 / 03</span>
+      </div>
+      <span class="intro-footer-note">NIA HOTEL DESIGN <i></i> INTERACTIVE EXPERIENCE</span>
+    </footer>
+  </section>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
